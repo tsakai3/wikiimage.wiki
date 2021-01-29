@@ -7,6 +7,8 @@ for the model flow and specification.
 
 [Code list for commodity and establishment type](https://github.com/smart-fm/simmobility/wiki/Code-List-for-Freight-Models)
 
+[SimMobilityFreight Base Model Parameters (PDF)](https://github.com/tsakai3/wikiimage/blob/main/200123_SM_Freight_base_model_estimations.pdf)
+
 ## Update from C++ version
 
 * Shipment size model was updated to make it sensitive to toll.
