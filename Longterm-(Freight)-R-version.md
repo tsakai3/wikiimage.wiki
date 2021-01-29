@@ -102,7 +102,7 @@ Use Code180608_FreightLT_all_210104.R **(MAIN)** to run Freight Long-Term. This 
 * freight.commodityattributes
 * freight.estb_density2012
 
-ONLY FOR SINGAPORE
+ONLY FOR SINGAPORE (empty table works for AI)
 * synpop.building_match              #ONLY FOR SINGAPORE
 * synpop_boston_12.sla_building"     #ONLY FOR SINGAPORE
 * synpop_boston_12.sla_addresses"    #ONLY FOR SINGAPORE
