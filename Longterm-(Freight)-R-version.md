@@ -19,7 +19,7 @@ Use Code180608_FreightLT_all_210104.R **(MAIN)** to run Freight Long-Term. This 
 * source("Code18020501_FreightLT_FGM_1_prod_201110.R")
 * source("Code21010801_FeightLT_FGM_prod_maximum_adj.R")
 * source("Code18020501_FreightLT_FGM_2_cons_201110.R")
-(This code further call `source("Code21010802_FeightLT_FGM_cons_maximum_adj.R"  )` 
+(This code further calls `source("Code21010802_FeightLT_FGM_cons_maximum_adj.R"`) 
 * source("Code18030701_FreightLT_SCM_210104.R")
 * source("Code20071301_Freight_LT_newShipmentsize_input_210104.R")   
 * source("Code18041601_Freight_LT_SHIPMENT_tollsensitive_210104.R")  
@@ -86,22 +86,22 @@ Use Code180608_FreightLT_all_210104.R **(MAIN)** to run Freight Long-Term. This 
 * freight.m8_supplier_selection
 * freight.m9_shipment_size
 
-### 2 Model
-synpop.establishment
-synpop.building_match              #ONLY FOR SINGAPORE
-synpop_boston_12.sla_building"     #ONLY FOR SINGAPORE
-synpop_boston_12.sla_addresses"    #ONLY FOR SINGAPORE
-demand.postcode_node_map"
-freight.import_export_address"     #ONLY FOR SINGAPORE
-freight.estb_wt_zoning_mtz1169"
-freight.industry_conversion"       #ONLY FOR SINGAPORE
-freight.zone_zone_distance_lt"
-freight.commodity_conversion
-freight.external_trip_point 
-freight.external_generation 
-freight.commodityattributes
-freight.nodes_within_chinatown  # ONLY FOR SINGAPORE
-freight.nodes_within_orchard"   # ONLY FOR SINGAPORE
-freight.estb_density2012
+### 2 Others
+* synpop.establishment
+* demand.postcode_node_map"
+* freight.estb_wt_zoning_mtz1169"
+* freight.zone_zone_distance_lt"
+* freight.commodity_conversion
+* freight.external_trip_point 
+* freight.external_generation 
+* freight.commodityattributes
+* freight.estb_density2012
 
-
+ONLY FOR SINGAPORE
+* synpop.building_match              #ONLY FOR SINGAPORE
+* synpop_boston_12.sla_building"     #ONLY FOR SINGAPORE
+* synpop_boston_12.sla_addresses"    #ONLY FOR SINGAPORE
+* freight.import_export_address"     #ONLY FOR SINGAPORE
+* freight.industry_conversion"       #ONLY FOR SINGAPORE
+* freight.nodes_within_chinatown     #ONLY FOR SINGAPORE
+* freight.nodes_within_orchard"      #ONLY FOR SINGAPORE
