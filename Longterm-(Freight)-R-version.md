@@ -5,12 +5,15 @@ or
 [Preprint](https://www.researchgate.net/profile/Takanori_Sakai2/publication/342716925_SimMobility_Freight_An_Agent-Based_Urban_Freight_Simulator_for_Evaluating_Logistics_Solutions/links/5f034937a6fdcc4ca44eb7d6/SimMobility-Freight-An-Agent-Based-Urban-Freight-Simulator-for-Evaluating-Logistics-Solutions.pdf)
 for the model flow and specification.
 
+[Code list for commodity and establishment type](https://github.com/smart-fm/simmobility/wiki/Code-List-for-Freight-Models)
+
 ## Update from C++ version
 
 * Shipment size model was updated to make it sensitive to toll.
 * How to process the input tables was updated for non-Singapore simulations, specifically for Auto-Innovative Prototype city.
 * Maximum production / consumption per establishment was added.
 * Maximum contract size was added.
+
 
 ## How to Run
 
