@@ -12,7 +12,6 @@ for the model flow and specification.
 * Maximum production / consumption per establishment was added.
 * Maximum contract size was added.
 
-
 ## How to Run
 
 ### Default Run
@@ -20,6 +19,7 @@ Use Code180608_FreightLT_all_210104.R **(MAIN)** to run Freight Long-Term. This 
 * source("Code18020501_FreightLT_FGM_1_prod_201110.R")
 * source("Code21010801_FeightLT_FGM_prod_maximum_adj.R")
 * source("Code18020501_FreightLT_FGM_2_cons_201110.R")
+(This code further call `source("Code21010802_FeightLT_FGM_cons_maximum_adj.R"  )` 
 * source("Code18030701_FreightLT_SCM_210104.R")
 * source("Code20071301_Freight_LT_newShipmentsize_input_210104.R")   
 * source("Code18041601_Freight_LT_SHIPMENT_tollsensitive_210104.R")  
@@ -38,23 +38,38 @@ Use Code180608_FreightLT_all_210104.R **(MAIN)** to run Freight Long-Term. This 
 > * `################################`
 
 > * `#### specify models ##############`
-> * `models <-          c( "SELECT * from freight.m1_shipper_identification",`
-> *                       `"SELECT * from freight.m2_production_commodity_type_fgv4_ai",`
-> *                       `"SELECT * from freight.m3_production_fgv4_ai",`
-> *                       `"SELECT * from freight.m5_consumption_commodity_type_fgv4_ai",`
-> *                       `"SELECT * from freight.m6_consumption_fgv4_ai",`
-> *                       `"SELECT * from freight.m7a_one_contract_fgv3_taka",`
-> *                       `"SELECT * from freight.m7b_first_contract_size_fgv3_taka",`
-> *                       `"SELECT * from freight.m7c_parameter_relation_fgv3_taka",`
-> *                       `"SELECT * from freight.m7d_number_of_suppliers_fgv3_taka",`
-> *                       `"SELECT * from freight.m8_supplier_selection_fgv3_taka",`
-> *                       `"SELECT * from freight.m9_shipment_size_fgv3_taka"  `
-> * `)`
+> * `models <-          c( XXXX )`
 > * `#################################`
 
+(Also look at input tables below.)
 
+> * `#### specify other tables #############`
+> * `ipt_est <- "SELECT * from synpop.establishment`
+> * `ipt_bum <- "SELECT * from synpop.building_match`
+> * `ipt_bld <- "SELECT * from synpo.sla_building`
+> * `ipt_adr <- "SELECT * from synpop.sla_addresses`
+> * `ipt_pnm <- "SELECT * from demand.postcode_node_map`
+> * `ipt_iea <- "SELECT * from freight.import_export_address`
+> * `ipt_ezm <- "SELECT * from freight.estb_wt_zoning_mtz1169`
+> * `ipt_idc <- "SELECT * from freight.industry_conversion`
+> * `ipt_zzd <- "SELECT * from freight.zone_zone_distance_lt`
+> * `ipt_ccv <- "SELECT * from freight.commodity_conversion`
+> * `ipt_etp <- "SELECT * from freight.external_trip_point`
+> * `ipt_egr <- "SELECT * from freight.external_generation`
+> * `ipt_coa <- "SELECT * from freight.commodityattributes`
+> * `ipt_nct <- "SELECT * from freight.nodes_within_chinatown`
+> * `ipt_noc <- "SELECT * from freight.nodes_within_orchard`
+> * `ipt_eds <- "SELECT * from freight.estb_density`
+> * `##########################################`
 
+(Also look at input tables below.)
 
+> * `##### other settings ###########`
+> * `maximum_job_size_of_restaurant_service  <- 150     # maximum job size for restaurant/service estabishment`
+> * `maximum_P_ton_annu                      <- 100000  # maximum annual production in tons  `
+> * `maximum_C_ton_annu                      <- 100000  # maximum annual consumption in tons`
+> * `max_contract_size                       <- 2000    # maximum contract size in annual-tons`
+> * `################################`
 
 
 ## Input tables
